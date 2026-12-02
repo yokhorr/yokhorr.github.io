@@ -1,60 +1,14 @@
 [
     {
-        "filmId": "yugly",
-        "name": "Дворняшка",
+        "filmId": "kolotun_i_volshebnoe_korolevstv",
+        "name": "Колотун и волшебное королевство",
         "rating": 6,
         "genres": [
-            "мультфильм",
-            "комедия",
+            "фэнтези",
             "приключения",
             "семейный"
         ],
-        "length": 85
-    },
-    {
-        "filmId": "lilja",
-        "name": "Лиля",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография"
-        ],
-        "length": 145
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "rozhdenie_imperii",
-        "name": "Рождение империи",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 140
-    },
-    {
-        "filmId": "turbozavry_superfilm",
-        "name": "Турбозавры. Суперфильм",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
-            "фантастика",
-            "приключения",
-            "детский",
-            "семейный"
-        ],
-        "length": 75
+        "length": 115
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -71,37 +25,25 @@
         "length": 150
     },
     {
-        "filmId": "79428",
-        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 50
-    },
-    {
-        "filmId": "bitva_motorov",
-        "name": "Битва моторов",
+        "filmId": "alexandr_i",
+        "name": "Александр I",
         "rating": 12,
         "genres": [
-            "приключения",
-            "драма",
-            "спорт"
+            "история",
+            "биография",
+            "драма"
         ],
-        "length": 145
+        "length": 110
     },
     {
-        "filmId": "dedmobil",
-        "name": "Дедмобиль",
-        "rating": 12,
+        "filmId": "i_play_rocky",
+        "name": "Рокки – это я",
+        "rating": 18,
         "genres": [
-            "комедия",
-            "семейный"
+            "биография",
+            "драма"
         ],
-        "length": 85
+        "length": 130
     },
     {
         "filmId": "the_cat_in_the_hat",
@@ -117,25 +59,16 @@
         "length": 105
     },
     {
-        "filmId": "kolotun_i_volshebnoe_korolevstv",
-        "name": "Колотун и волшебное королевство",
+        "filmId": "yugly",
+        "name": "Дворняшка",
         "rating": 6,
         "genres": [
-            "фэнтези",
+            "мультфильм",
+            "комедия",
             "приключения",
             "семейный"
         ],
-        "length": 115
-    },
-    {
-        "filmId": "i_play_rocky",
-        "name": "Рокки – это я",
-        "rating": 18,
-        "genres": [
-            "биография",
-            "драма"
-        ],
-        "length": 130
+        "length": 85
     },
     {
         "filmId": "prikljuchenija_pingvinenka",
@@ -163,6 +96,19 @@
         "length": 105
     },
     {
+        "filmId": "turbozavry_superfilm",
+        "name": "Турбозавры. Суперфильм",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "фантастика",
+            "приключения",
+            "детский",
+            "семейный"
+        ],
+        "length": 75
+    },
+    {
         "filmId": "ispytanie_aulom_2_hod_konem",
         "name": "Испытание аулом 2. Ход конём",
         "rating": 6,
@@ -173,15 +119,25 @@
         "length": 85
     },
     {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
+        "filmId": "rozhdenie_imperii",
+        "name": "Рождение империи",
         "rating": 12,
         "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
+            "история",
+            "биография",
+            "драма"
         ],
-        "length": 115
+        "length": 140
+    },
+    {
+        "filmId": "dedmobil",
+        "name": "Дедмобиль",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
     },
     {
         "filmId": "steps",
@@ -196,6 +152,17 @@
             "семейный"
         ],
         "length": 100
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
     },
     {
         "filmId": "minions_and_monsters",
@@ -219,6 +186,27 @@
             "драма"
         ],
         "length": 135
+    },
+    {
+        "filmId": "bitva_motorov",
+        "name": "Битва моторов",
+        "rating": 12,
+        "genres": [
+            "приключения",
+            "драма",
+            "спорт"
+        ],
+        "length": 145
+    },
+    {
+        "filmId": "lilja",
+        "name": "Лиля",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография"
+        ],
+        "length": 145
     },
     {
         "filmId": "heart_of_the_beast",
@@ -266,25 +254,24 @@
         "length": 150
     },
     {
-        "filmId": "pushkins_fairy_tales",
-        "name": "Театр Наций: Сказки Пушкина",
-        "rating": 12,
-        "genres": [
-            "фильм-спектакль"
-        ],
-        "length": 135
-    },
-    {
-        "filmId": "the_hunger",
-        "name": "Голод",
+        "filmId": "the_sleeper_el_caravaggio_per",
+        "name": "Арт-лекторий: Караваджо: Се человек",
         "rating": 18,
         "genres": [
-            "ужасы",
-            "триллер",
-            "драма",
-            "мелодрама"
+            "документальный"
         ],
-        "length": 100
+        "length": 80
+    },
+    {
+        "filmId": "harry_potter_and_the_order_",
+        "name": "Гарри Поттер и Орден Феникса",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 135
     },
     {
         "filmId": "the_odyssey",
@@ -307,26 +294,6 @@
         "length": 90
     },
     {
-        "filmId": "the_sleeper_el_caravaggio_per",
-        "name": "Арт-лекторий: Караваджо: Се человек",
-        "rating": 18,
-        "genres": [
-            "документальный"
-        ],
-        "length": 80
-    },
-    {
-        "filmId": "harry_potter_and_the_order_",
-        "name": "Гарри Поттер и Орден Феникса",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 135
-    },
-    {
         "filmId": "whalefall",
         "name": "Кит: Во тьме глубин",
         "rating": 18,
@@ -337,6 +304,18 @@
         "length": 105
     },
     {
+        "filmId": "wildwood",
+        "name": "Ведьмин лес",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 130
+    },
+    {
         "filmId": "ochen_skazochnye_dela",
         "name": "Очень сказочные дела",
         "rating": 18,
@@ -345,6 +324,17 @@
             "фэнтези"
         ],
         "length": 110
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
     },
     {
         "filmId": "79178",
@@ -369,6 +359,19 @@
         "length": 125
     },
     {
+        "filmId": "forgotten_island",
+        "name": "Остров забвения",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 110
+    },
+    {
         "filmId": "nutcracker_the_untold_story",
         "name": "Щелкунчик и Крысиный король",
         "rating": 6,
@@ -391,27 +394,39 @@
         "length": 80
     },
     {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
+        "filmId": "the_rivals_of_amziah_king",
+        "name": "Гнев улья",
         "rating": 18,
         "genres": [
             "драма",
-            "биография",
-            "спорт"
+            "комедия",
+            "детектив",
+            "криминал",
+            "музыка"
         ],
-        "length": -1
+        "length": 130
     },
     {
-        "filmId": "wildwood",
-        "name": "Ведьмин лес",
-        "rating": 6,
+        "filmId": "garri_potter_i_kubok_ognja",
+        "name": "Гарри Поттер и Кубок огня",
+        "rating": 16,
         "genres": [
-            "мультфильм",
             "фэнтези",
             "приключения",
             "семейный"
         ],
-        "length": 130
+        "length": 150
+    },
+    {
+        "filmId": "bridget_joness_diary",
+        "name": "Дневник Бриджит Джонс",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "мелодрама",
+            "драма"
+        ],
+        "length": 100
     },
     {
         "filmId": "avgust",
@@ -435,19 +450,6 @@
         "length": -1
     },
     {
-        "filmId": "the_rivals_of_amziah_king",
-        "name": "Гнев улья",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия",
-            "детектив",
-            "криминал",
-            "музыка"
-        ],
-        "length": 130
-    },
-    {
         "filmId": "79179",
         "name": "Женщина в черном. Восставшая",
         "rating": 18,
@@ -455,17 +457,6 @@
             "ужасы"
         ],
         "length": 90
-    },
-    {
-        "filmId": "bridget_joness_diary",
-        "name": "Дневник Бриджит Джонс",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "мелодрама",
-            "драма"
-        ],
-        "length": 100
     },
     {
         "filmId": "wa_lana_fel_khayal_hob",
@@ -661,7 +652,7 @@
     },
     {
         "filmId": "everyone_says_i_love_you",
-        "name": "Все говорят, что люблю тебя",
+        "name": "Все говорят, что я люблю тебя",
         "rating": 18,
         "genres": [
             "мюзикл",
