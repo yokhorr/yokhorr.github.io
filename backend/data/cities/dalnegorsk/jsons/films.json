@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "diva",
+        "name": "Дива",
+        "rating": 16,
+        "genres": [
+            "драма",
+            "фэнтези"
+        ],
+        "length": 125
+    },
+    {
         "filmId": "the_hunger_games_sunrise",
         "name": "Голодные игры: Рассвет жатвы",
         "rating": 18,
@@ -14,25 +24,48 @@
         "length": 150
     },
     {
-        "filmId": "kolotun_i_volshebnoe_korolevstv",
-        "name": "Колотун и волшебное королевство",
-        "rating": 6,
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
         "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
+            "драма",
+            "биография",
+            "спорт"
         ],
-        "length": 115
+        "length": -1
     },
     {
-        "filmId": "dedmobil",
-        "name": "Дедмобиль",
-        "rating": 12,
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
         "genres": [
             "комедия",
-            "семейный"
+            "фэнтези"
         ],
-        "length": 85
+        "length": 110
+    },
+    {
+        "filmId": "tajnaja_komnata_i_chudo_sveta",
+        "name": "Тайная комната и чудо света",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": 80
+    },
+    {
+        "filmId": "79178",
+        "name": "Сказочные выходные",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
     },
     {
         "filmId": "alexandr_i",
@@ -44,15 +77,5 @@
             "драма"
         ],
         "length": 110
-    },
-    {
-        "filmId": "i_play_rocky",
-        "name": "Рокки – это я",
-        "rating": 18,
-        "genres": [
-            "биография",
-            "драма"
-        ],
-        "length": 130
     }
 ]

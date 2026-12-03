@@ -1,47 +1,24 @@
 [
     {
-        "filmId": "yugly",
-        "name": "Дворняшка",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "комедия",
-            "приключения",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "kolotun_i_volshebnoe_korolevstv",
-        "name": "Колотун и волшебное королевство",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "dedmobil",
-        "name": "Дедмобиль",
-        "rating": 12,
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
         "genres": [
             "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
+            "фэнтези"
         ],
         "length": 110
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -56,5 +33,49 @@
             "приключения"
         ],
         "length": 150
+    },
+    {
+        "filmId": "tajnaja_komnata_i_chudo_sveta",
+        "name": "Тайная комната и чудо света",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": 80
+    },
+    {
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "diva",
+        "name": "Дива",
+        "rating": 16,
+        "genres": [
+            "драма",
+            "фэнтези"
+        ],
+        "length": 125
+    },
+    {
+        "filmId": "79178",
+        "name": "Сказочные выходные",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
     }
 ]

@@ -1,15 +1,14 @@
 [
     {
-        "filmId": "yugly",
-        "name": "Дворняшка",
+        "filmId": "nutcracker_the_untold_story",
+        "name": "Щелкунчик и Крысиный король",
         "rating": 6,
         "genres": [
-            "мультфильм",
-            "комедия",
-            "приключения",
+            "фэнтези",
+            "мюзикл",
             "семейный"
         ],
-        "length": 85
+        "length": 110
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -26,27 +25,73 @@
         "length": 150
     },
     {
-        "filmId": "turbozavry_superfilm",
-        "name": "Турбозавры. Суперфильм",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
-            "фантастика",
-            "приключения",
-            "детский",
-            "семейный"
-        ],
-        "length": 75
-    },
-    {
-        "filmId": "i_play_rocky",
-        "name": "Рокки – это я",
+        "filmId": "vershina",
+        "name": "Вершина",
         "rating": 18,
         "genres": [
-            "биография",
+            "триллер",
             "драма"
         ],
-        "length": 130
+        "length": -1
+    },
+    {
+        "filmId": "godzilla_minus_zero",
+        "name": "Годзилла: Минус ноль",
+        "rating": 16,
+        "genres": [
+            "фантастика",
+            "боевик",
+            "драма"
+        ],
+        "length": 135
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "yugly",
+        "name": "Дворняшка",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "79178",
+        "name": "Сказочные выходные",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "steps",
+        "name": "Сводные сёстры",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "мюзикл",
+            "фэнтези",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 100
     },
     {
         "filmId": "alexandr_i",
@@ -60,6 +105,17 @@
         "length": 110
     },
     {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
+    },
+    {
         "filmId": "ebenezer",
         "name": "Скрудж",
         "rating": 12,
@@ -69,16 +125,5 @@
             "комедия"
         ],
         "length": 115
-    },
-    {
-        "filmId": "godzilla_minus_zero",
-        "name": "Годзилла: Минус ноль",
-        "rating": 16,
-        "genres": [
-            "фантастика",
-            "боевик",
-            "драма"
-        ],
-        "length": 135
     }
 ]
