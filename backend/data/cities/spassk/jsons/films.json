@@ -1,14 +1,13 @@
 [
     {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
         "rating": 18,
         "genres": [
-            "драма",
-            "биография",
-            "спорт"
+            "комедия",
+            "фэнтези"
         ],
-        "length": -1
+        "length": 110
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -25,15 +24,15 @@
         "length": 150
     },
     {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
         "genres": [
-            "история",
+            "драма",
             "биография",
-            "драма"
+            "спорт"
         ],
-        "length": 110
+        "length": -1
     },
     {
         "filmId": "yugly",
@@ -48,6 +47,17 @@
         "length": 85
     },
     {
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 110
+    },
+    {
         "filmId": "nutcracker_the_untold_story",
         "name": "Щелкунчик и Крысиный король",
         "rating": 6,
@@ -55,16 +65,6 @@
             "фэнтези",
             "мюзикл",
             "семейный"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
         ],
         "length": 110
     }
