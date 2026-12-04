@@ -1,85 +1,5 @@
 [
     {
-        "filmId": "garri_potter_i_kubok_ognja",
-        "name": "Гарри Поттер и Кубок огня",
-        "rating": 16,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "vershina",
-        "name": "Вершина",
-        "rating": 18,
-        "genres": [
-            "триллер",
-            "драма"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "how_to_rob_a_bank",
-        "name": "Как ограбить банк",
-        "rating": 16,
-        "genres": [
-            "боевик",
-            "триллер",
-            "драма",
-            "комедия",
-            "криминал"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
         "filmId": "steps",
         "name": "Сводные сёстры",
         "rating": 6,
@@ -140,6 +60,31 @@
         "length": 110
     },
     {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 150
+    },
+    {
+        "filmId": "garri_potter_i_kubok_ognja",
+        "name": "Гарри Поттер и Кубок огня",
+        "rating": 16,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 150
+    },
+    {
         "filmId": "rozhdenie_imperii",
         "name": "Рождение империи",
         "rating": 12,
@@ -149,5 +94,60 @@
             "драма"
         ],
         "length": 140
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
+        "filmId": "how_to_rob_a_bank",
+        "name": "Как ограбить банк",
+        "rating": 16,
+        "genres": [
+            "боевик",
+            "триллер",
+            "драма",
+            "комедия",
+            "криминал"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "vershina",
+        "name": "Вершина",
+        "rating": 18,
+        "genres": [
+            "триллер",
+            "драма"
+        ],
+        "length": -1
     }
 ]

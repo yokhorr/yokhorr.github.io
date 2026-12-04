@@ -1,24 +1,14 @@
 [
     {
-        "filmId": "diva",
-        "name": "Дива",
-        "rating": 16,
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
         "genres": [
+            "фэнтези",
             "драма",
-            "фэнтези"
+            "комедия"
         ],
-        "length": 125
-    },
-    {
-        "filmId": "bridget_joness_diary",
-        "name": "Дневник Бриджит Джонс",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "мелодрама",
-            "драма"
-        ],
-        "length": 100
+        "length": 115
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -33,6 +23,39 @@
             "приключения"
         ],
         "length": 150
+    },
+    {
+        "filmId": "yugly",
+        "name": "Дворняшка",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "diva",
+        "name": "Дива",
+        "rating": 16,
+        "genres": [
+            "драма",
+            "фэнтези"
+        ],
+        "length": 125
+    },
+    {
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 110
     },
     {
         "filmId": "79178",
@@ -57,158 +80,6 @@
         "length": 110
     },
     {
-        "filmId": "rozhdenie_imperii",
-        "name": "Рождение империи",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 140
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "dedmobil",
-        "name": "Дедмобиль",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "wa_lana_fel_khayal_hob",
-        "name": "Премия «‎Бриллиантовая бабочка»: В мечтах… живёт любовь?",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "мелодрама"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "heart_of_the_beast",
-        "name": "Сердце зверя",
-        "rating": 16,
-        "genres": [
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "vershina",
-        "name": "Вершина",
-        "rating": 18,
-        "genres": [
-            "триллер",
-            "драма"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "the_odyssey",
-        "name": "Одиссея",
-        "rating": 18,
-        "genres": [
-            "фэнтези",
-            "боевик",
-            "приключения"
-        ],
-        "length": 170
-    },
-    {
-        "filmId": "you_can_see_everything",
-        "name": "Увидеть всё",
-        "rating": 18,
-        "genres": [
-            "документальный",
-            "биография"
-        ],
-        "length": 175
-    },
-    {
-        "filmId": "the_rivals_of_amziah_king",
-        "name": "Гнев улья",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия",
-            "детектив",
-            "криминал",
-            "музыка"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "godzilla_minus_zero",
-        "name": "Годзилла: Минус ноль",
-        "rating": 16,
-        "genres": [
-            "фантастика",
-            "боевик",
-            "драма"
-        ],
-        "length": 135
-    },
-    {
-        "filmId": "tenung",
-        "name": "Женщина в черном. Восставшая",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "yugly",
-        "name": "Дворняшка",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "комедия",
-            "приключения",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
         "filmId": "79428",
         "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
         "rating": 0,
@@ -219,6 +90,17 @@
             "фэнтези"
         ],
         "length": 50
+    },
+    {
+        "filmId": "rozhdenie_imperii",
+        "name": "Рождение империи",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 140
     },
     {
         "filmId": "turbozavry_superfilm",
@@ -272,6 +154,27 @@
         "length": 100
     },
     {
+        "filmId": "dedmobil",
+        "name": "Дедмобиль",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
+    },
+    {
         "filmId": "tajnaja_komnata_i_chudo_sveta",
         "name": "Тайная комната и чудо света",
         "rating": 6,
@@ -293,6 +196,16 @@
             "семейный"
         ],
         "length": 130
+    },
+    {
+        "filmId": "you_can_see_everything",
+        "name": "Увидеть всё",
+        "rating": 18,
+        "genres": [
+            "документальный",
+            "биография"
+        ],
+        "length": 175
     },
     {
         "filmId": "ispytanie_aulom_2_hod_konem",
@@ -347,6 +260,17 @@
         "length": 105
     },
     {
+        "filmId": "bridget_joness_diary",
+        "name": "Дневник Бриджит Джонс",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "мелодрама",
+            "драма"
+        ],
+        "length": 100
+    },
+    {
         "filmId": "elki_13",
         "name": "Ёлки 13",
         "rating": 12,
@@ -386,6 +310,61 @@
             "драма"
         ],
         "length": 122
+    },
+    {
+        "filmId": "vershina",
+        "name": "Вершина",
+        "rating": 18,
+        "genres": [
+            "триллер",
+            "драма"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "the_odyssey",
+        "name": "Одиссея",
+        "rating": 18,
+        "genres": [
+            "фэнтези",
+            "боевик",
+            "приключения"
+        ],
+        "length": 170
+    },
+    {
+        "filmId": "heart_of_the_beast",
+        "name": "Сердце зверя",
+        "rating": 16,
+        "genres": [
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "the_rivals_of_amziah_king",
+        "name": "Гнев улья",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "комедия",
+            "детектив",
+            "криминал",
+            "музыка"
+        ],
+        "length": 130
+    },
+    {
+        "filmId": "tenung",
+        "name": "Женщина в черном. Восставшая",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
     },
     {
         "filmId": "krasavica",
@@ -527,6 +506,13 @@
             "драма"
         ],
         "length": 150
+    },
+    {
+        "filmId": "79661",
+        "name": "Киноклуб Кино и смыслы: х/ф Реальная любовь",
+        "rating": 18,
+        "genres": [],
+        "length": -1
     },
     {
         "filmId": "everyone_says_i_love_you",
