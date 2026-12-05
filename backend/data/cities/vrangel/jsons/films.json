@@ -1,16 +1,5 @@
 [
     {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
         "filmId": "the_hunger_games_sunrise",
         "name": "Голодные игры: Рассвет жатвы",
         "rating": 18,
@@ -127,6 +116,17 @@
         "length": 110
     },
     {
+        "filmId": "kolotun_i_volshebnoe_korolevstv",
+        "name": "Колотун и волшебное королевство",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 115
+    },
+    {
         "filmId": "forgotten_island",
         "name": "Остров забвения",
         "rating": 6,
@@ -154,16 +154,6 @@
         "length": 100
     },
     {
-        "filmId": "dedmobil",
-        "name": "Дедмобиль",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
         "filmId": "maserati_the_brothers",
         "name": "Мазерати",
         "rating": 18,
@@ -173,6 +163,16 @@
             "спорт"
         ],
         "length": -1
+    },
+    {
+        "filmId": "dedmobil",
+        "name": "Дедмобиль",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
     },
     {
         "filmId": "tajnaja_komnata_i_chudo_sveta",
@@ -198,14 +198,13 @@
         "length": 130
     },
     {
-        "filmId": "you_can_see_everything",
-        "name": "Увидеть всё",
-        "rating": 18,
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
         "genres": [
-            "документальный",
-            "биография"
+            "комедия"
         ],
-        "length": 175
+        "length": 105
     },
     {
         "filmId": "ispytanie_aulom_2_hod_konem",
@@ -216,155 +215,6 @@
             "семейный"
         ],
         "length": 85
-    },
-    {
-        "filmId": "harry_potter_and_the_deathly_",
-        "name": "Гарри Поттер и Дары смерти: Часть 1",
-        "rating": 16,
-        "genres": [
-            "боевик",
-            "фэнтези",
-            "приключения",
-            "детектив"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "kolotun_i_volshebnoe_korolevstv",
-        "name": "Колотун и волшебное королевство",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "lilja",
-        "name": "Лиля",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография"
-        ],
-        "length": 145
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "bridget_joness_diary",
-        "name": "Дневник Бриджит Джонс",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "мелодрама",
-            "драма"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "garri_potter_i_kubok_ognja",
-        "name": "Гарри Поттер и Кубок огня",
-        "rating": 16,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "perelomnyj_moment",
-        "name": "Премия «‎Бриллиантовая бабочка»: Переломный момент",
-        "rating": 16,
-        "genres": [
-            "драма",
-            "спорт"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "ruka_pravde",
-        "name": "Премия «‎Бриллиантовая бабочка»: Рука правосудия",
-        "rating": 18,
-        "genres": [
-            "триллер",
-            "драма"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "vershina",
-        "name": "Вершина",
-        "rating": 18,
-        "genres": [
-            "триллер",
-            "драма"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "the_odyssey",
-        "name": "Одиссея",
-        "rating": 18,
-        "genres": [
-            "фэнтези",
-            "боевик",
-            "приключения"
-        ],
-        "length": 170
-    },
-    {
-        "filmId": "heart_of_the_beast",
-        "name": "Сердце зверя",
-        "rating": 16,
-        "genres": [
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "the_rivals_of_amziah_king",
-        "name": "Гнев улья",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия",
-            "детектив",
-            "криминал",
-            "музыка"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "tenung",
-        "name": "Женщина в черном. Восставшая",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
     },
     {
         "filmId": "krasavica",
@@ -388,6 +238,114 @@
             "детектив"
         ],
         "length": 145
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
+        "filmId": "lilja",
+        "name": "Лиля",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография"
+        ],
+        "length": 145
+    },
+    {
+        "filmId": "garri_potter_i_kubok_ognja",
+        "name": "Гарри Поттер и Кубок огня",
+        "rating": 16,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 150
+    },
+    {
+        "filmId": "bridget_joness_diary",
+        "name": "Дневник Бриджит Джонс",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "мелодрама",
+            "драма"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "vershina",
+        "name": "Вершина",
+        "rating": 18,
+        "genres": [
+            "триллер",
+            "драма"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "the_odyssey",
+        "name": "Одиссея",
+        "rating": 18,
+        "genres": [
+            "фэнтези",
+            "боевик",
+            "приключения"
+        ],
+        "length": 170
+    },
+    {
+        "filmId": "you_can_see_everything",
+        "name": "Увидеть всё",
+        "rating": 18,
+        "genres": [
+            "документальный",
+            "биография"
+        ],
+        "length": 175
+    },
+    {
+        "filmId": "the_rivals_of_amziah_king",
+        "name": "Гнев улья",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "комедия",
+            "детектив",
+            "криминал",
+            "музыка"
+        ],
+        "length": 130
+    },
+    {
+        "filmId": "heart_of_the_beast",
+        "name": "Сердце зверя",
+        "rating": 16,
+        "genres": [
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "tenung",
+        "name": "Женщина в черном. Восставшая",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
     },
     {
         "filmId": "ja_stanu_kapitanom",
@@ -453,6 +411,16 @@
             "детектив"
         ],
         "length": 150
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": -1
     },
     {
         "filmId": "volchek",
@@ -524,6 +492,18 @@
             "комедия"
         ],
         "length": 122
+    },
+    {
+        "filmId": "harry_potter_and_the_deathly_",
+        "name": "Гарри Поттер и Дары смерти: Часть 1",
+        "rating": 16,
+        "genres": [
+            "боевик",
+            "фэнтези",
+            "приключения",
+            "детектив"
+        ],
+        "length": 130
     },
     {
         "filmId": "sen_to_chihiro_no_kamikakushi",
