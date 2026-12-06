@@ -24,6 +24,16 @@
         "length": -1
     },
     {
+        "filmId": "diva",
+        "name": "Дива",
+        "rating": 16,
+        "genres": [
+            "драма",
+            "фэнтези"
+        ],
+        "length": 125
+    },
+    {
         "filmId": "alexandr_i",
         "name": "Александр I",
         "rating": 12,
@@ -94,16 +104,6 @@
         "length": 110
     },
     {
-        "filmId": "diva",
-        "name": "Дива",
-        "rating": 16,
-        "genres": [
-            "драма",
-            "фэнтези"
-        ],
-        "length": 125
-    },
-    {
         "filmId": "ispytanie_aulom_2_hod_konem",
         "name": "Испытание аулом 2. Ход конём",
         "rating": 6,
@@ -123,6 +123,15 @@
             "комедия"
         ],
         "length": 115
+    },
+    {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
     },
     {
         "filmId": "rozhdenie_imperii",
@@ -168,24 +177,5 @@
             "криминал"
         ],
         "length": 110
-    },
-    {
-        "filmId": "other_mommy",
-        "name": "Чужая мама",
-        "rating": 18,
-        "genres": [
-            "ужасы",
-            "триллер"
-        ],
-        "length": 95
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
     }
 ]

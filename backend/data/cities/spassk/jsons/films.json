@@ -23,14 +23,15 @@
         "length": 85
     },
     {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
         "rating": 18,
         "genres": [
-            "комедия",
-            "фэнтези"
+            "драма",
+            "биография",
+            "спорт"
         ],
-        "length": 110
+        "length": -1
     },
     {
         "filmId": "nutcracker_the_untold_story",
@@ -40,6 +41,16 @@
             "фэнтези",
             "мюзикл",
             "семейный"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
         ],
         "length": 110
     },
@@ -56,16 +67,5 @@
             "приключения"
         ],
         "length": 150
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": -1
     }
 ]
