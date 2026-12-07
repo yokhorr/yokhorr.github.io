@@ -1,5 +1,26 @@
 [
     {
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
         "filmId": "yugly",
         "name": "Дворняшка",
         "rating": 6,
@@ -22,27 +43,6 @@
         "length": 125
     },
     {
-        "filmId": "lilja",
-        "name": "Лиля",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография"
-        ],
-        "length": 145
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
         "filmId": "rozhdenie_imperii",
         "name": "Рождение империи",
         "rating": 12,
@@ -52,28 +52,6 @@
             "драма"
         ],
         "length": 140
-    },
-    {
-        "filmId": "79178",
-        "name": "Сказочные выходные",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "комедия",
-            "фэнтези",
-            "приключения"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -90,16 +68,14 @@
         "length": 150
     },
     {
-        "filmId": "79428",
-        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
-        "rating": 0,
+        "filmId": "lilja",
+        "name": "Лиля",
+        "rating": 18,
         "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
-            "фэнтези"
+            "драма",
+            "биография"
         ],
-        "length": 50
+        "length": 145
     },
     {
         "filmId": "turbozavry_superfilm",
@@ -113,6 +89,18 @@
             "семейный"
         ],
         "length": 75
+    },
+    {
+        "filmId": "79178",
+        "name": "Сказочные выходные",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
     },
     {
         "filmId": "forgotten_island",
@@ -175,6 +163,15 @@
         "length": 80
     },
     {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
         "filmId": "ispytanie_aulom_2_hod_konem",
         "name": "Испытание аулом 2. Ход конём",
         "rating": 6,
@@ -183,15 +180,6 @@
             "семейный"
         ],
         "length": 85
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
     },
     {
         "filmId": "dedmobil",
@@ -227,17 +215,6 @@
         "length": 130
     },
     {
-        "filmId": "bridget_joness_diary",
-        "name": "Дневник Бриджит Джонс",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "мелодрама",
-            "драма"
-        ],
-        "length": 100
-    },
-    {
         "filmId": "ebenezer",
         "name": "Скрудж",
         "rating": 12,
@@ -249,26 +226,45 @@
         "length": 115
     },
     {
-        "filmId": "ja_stanu_kapitanom",
-        "name": "Я стану капитаном",
-        "rating": 6,
+        "filmId": "bridget_joness_diary",
+        "name": "Дневник Бриджит Джонс",
+        "rating": 18,
         "genres": [
-            "драма",
-            "семейный",
-            "приключения"
+            "комедия",
+            "мелодрама",
+            "драма"
         ],
         "length": 100
     },
     {
-        "filmId": "singin_in_the_rain",
-        "name": "Поющие под дождем",
-        "rating": 12,
+        "filmId": "wiener_staatsoper_die_zauberfl",
+        "name": "Венская опера: Волшебная флейта",
+        "rating": 16,
         "genres": [
-            "мюзикл",
-            "мелодрама",
-            "комедия"
+            "фильм-спектакль",
+            "опера"
         ],
-        "length": 105
+        "length": 170
+    },
+    {
+        "filmId": "goldfinger",
+        "name": "Голдфингер",
+        "rating": 18,
+        "genres": [
+            "боевик",
+            "триллер",
+            "приключения"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "51814",
+        "name": "«Джон Гальяно — последний корсар мира моды» — Лекция Я. Михеева",
+        "rating": 16,
+        "genres": [
+            "лекция"
+        ],
+        "length": 122
     },
     {
         "filmId": "vershina",
@@ -324,34 +320,16 @@
         "length": 90
     },
     {
-        "filmId": "wiener_staatsoper_die_zauberfl",
-        "name": "Венская опера: Волшебная флейта",
-        "rating": 16,
+        "filmId": "79428",
+        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
+        "rating": 0,
         "genres": [
-            "фильм-спектакль",
-            "опера"
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
         ],
-        "length": 170
-    },
-    {
-        "filmId": "goldfinger",
-        "name": "Голдфингер",
-        "rating": 18,
-        "genres": [
-            "боевик",
-            "триллер",
-            "приключения"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "51814",
-        "name": "«Джон Гальяно — последний корсар мира моды» — Лекция Я. Михеева",
-        "rating": 16,
-        "genres": [
-            "лекция"
-        ],
-        "length": 122
+        "length": 50
     },
     {
         "filmId": "harry_potter_6",
@@ -367,16 +345,6 @@
         "length": 150
     },
     {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": -1
-    },
-    {
         "filmId": "reisen_mot_nord",
         "name": "Кай и Герда: Путешествие к Снежной королеве",
         "rating": 6,
@@ -387,6 +355,61 @@
             "фэнтези"
         ],
         "length": 85
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "twilight_saga_breaking_dawn",
+        "name": "Сумерки. Сага. Рассвет: Часть 1",
+        "rating": 18,
+        "genres": [
+            "фэнтези",
+            "триллер",
+            "драма",
+            "мелодрама"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "padshij",
+        "name": "Падший",
+        "rating": 18,
+        "genres": [
+            "триллер"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "meido_in_abisu_mezameru_shinpi",
+        "name": "Созданный в бездне: Тайна пробуждения",
+        "rating": 18,
+        "genres": [
+            "аниме",
+            "мультфильм",
+            "фэнтези",
+            "фантастика",
+            "приключения"
+        ],
+        "length": 70
+    },
+    {
+        "filmId": "ink",
+        "name": "Чернила",
+        "rating": 18,
+        "genres": [
+            "триллер",
+            "драма",
+            "биография"
+        ],
+        "length": -1
     },
     {
         "filmId": "volchek",
@@ -408,19 +431,6 @@
         "length": 122
     },
     {
-        "filmId": "meido_in_abisu_mezameru_shinpi",
-        "name": "Созданный в бездне: Тайна пробуждения",
-        "rating": 18,
-        "genres": [
-            "аниме",
-            "мультфильм",
-            "фэнтези",
-            "фантастика",
-            "приключения"
-        ],
-        "length": 70
-    },
-    {
         "filmId": "interstellar",
         "name": "Интерстеллар",
         "rating": 16,
@@ -432,16 +442,14 @@
         "length": 170
     },
     {
-        "filmId": "twilight_saga_breaking_dawn",
-        "name": "Сумерки. Сага. Рассвет: Часть 1",
-        "rating": 18,
+        "filmId": "rodnaja_krov",
+        "name": "Родная кровь",
+        "rating": 16,
         "genres": [
-            "фэнтези",
             "триллер",
-            "драма",
-            "мелодрама"
+            "драма"
         ],
-        "length": 122
+        "length": 100
     },
     {
         "filmId": "16754",
@@ -552,17 +560,6 @@
         "length": -1
     },
     {
-        "filmId": "primetime",
-        "name": "Прайм-тайм",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "криминал"
-        ],
-        "length": -1
-    },
-    {
         "filmId": "14362",
         "name": "Восемь с половиной",
         "rating": 18,
@@ -571,5 +568,15 @@
             "драма"
         ],
         "length": 140
+    },
+    {
+        "filmId": "49386",
+        "name": "Нуреев: Щелкунчик",
+        "rating": 6,
+        "genres": [
+            "балет",
+            "фильм-спектакль"
+        ],
+        "length": 100
     }
 ]
