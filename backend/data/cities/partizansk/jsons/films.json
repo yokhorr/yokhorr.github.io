@@ -1,14 +1,26 @@
 [
     {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
+        "filmId": "yugly",
+        "name": "Дворняшка",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "rozhdenie_imperii",
+        "name": "Рождение империи",
         "rating": 12,
         "genres": [
             "история",
             "биография",
             "драма"
         ],
-        "length": 110
+        "length": 140
     },
     {
         "filmId": "ochen_skazochnye_dela",
@@ -19,6 +31,19 @@
             "фэнтези"
         ],
         "length": 110
+    },
+    {
+        "filmId": "turbozavry_superfilm",
+        "name": "Турбозавры. Суперфильм",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "фантастика",
+            "приключения",
+            "детский",
+            "семейный"
+        ],
+        "length": 75
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -35,49 +60,6 @@
         "length": 150
     },
     {
-        "filmId": "yugly",
-        "name": "Дворняшка",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "комедия",
-            "приключения",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "diva",
-        "name": "Дива",
-        "rating": 16,
-        "genres": [
-            "драма",
-            "фэнтези"
-        ],
-        "length": 125
-    },
-    {
-        "filmId": "lilja",
-        "name": "Лиля",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография"
-        ],
-        "length": 145
-    },
-    {
-        "filmId": "rozhdenie_imperii",
-        "name": "Рождение империи",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 140
-    },
-    {
         "filmId": "79178",
         "name": "Сказочные выходные",
         "rating": 6,
@@ -90,29 +72,25 @@
         "length": -1
     },
     {
-        "filmId": "79428",
-        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
-        "rating": 0,
+        "filmId": "diva",
+        "name": "Дива",
+        "rating": 16,
         "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
+            "драма",
             "фэнтези"
         ],
-        "length": 50
+        "length": 125
     },
     {
-        "filmId": "turbozavry_superfilm",
-        "name": "Турбозавры. Суперфильм",
-        "rating": 0,
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
         "genres": [
-            "мультфильм",
-            "фантастика",
-            "приключения",
-            "детский",
-            "семейный"
+            "история",
+            "биография",
+            "драма"
         ],
-        "length": 75
+        "length": 110
     },
     {
         "filmId": "forgotten_island",
@@ -324,6 +302,16 @@
         "length": 90
     },
     {
+        "filmId": "lilja",
+        "name": "Лиля",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография"
+        ],
+        "length": 145
+    },
+    {
         "filmId": "wiener_staatsoper_die_zauberfl",
         "name": "Венская опера: Волшебная флейта",
         "rating": 16,
@@ -352,6 +340,18 @@
             "лекция"
         ],
         "length": 122
+    },
+    {
+        "filmId": "79428",
+        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 50
     },
     {
         "filmId": "harry_potter_6",
