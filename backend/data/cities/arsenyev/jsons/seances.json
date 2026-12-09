@@ -1,34 +1,61 @@
 [
     {
-        "date": "09.12",
-        "time": "13:20",
-        "filmId": "steps",
+        "date": "10.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "09:30",
+        "filmId": "79178",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "11:10",
+        "filmId": "nutcracker_the_untold_story",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 360,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "13:15",
+        "filmId": "elki_13",
         "theatre": "Космос",
         "cost": 400,
         "is3d": false,
         "buyLink": null
     },
     {
-        "date": "09.12",
-        "time": "14:10",
-        "filmId": "alexandr_i",
-        "theatre": "Космос",
-        "cost": 400,
-        "is3d": false,
-        "buyLink": null
-    },
-    {
-        "date": "09.12",
-        "time": "15:10",
-        "filmId": "maserati_the_brothers",
-        "theatre": "Космос",
-        "cost": 400,
-        "is3d": false,
-        "buyLink": null
-    },
-    {
-        "date": "09.12",
-        "time": "16:10",
+        "date": "10.12",
+        "time": "14:25",
         "filmId": "ebenezer",
         "theatre": "Космос",
         "cost": 400,
@@ -36,17 +63,17 @@
         "buyLink": null
     },
     {
-        "date": "09.12",
-        "time": "17:00",
-        "filmId": "nutcracker_the_untold_story",
+        "date": "10.12",
+        "time": "15:00",
+        "filmId": "maserati_the_brothers",
         "theatre": "Космос",
         "cost": 400,
-        "is3d": true,
+        "is3d": false,
         "buyLink": null
     },
     {
-        "date": "09.12",
-        "time": "18:15",
+        "date": "10.12",
+        "time": "16:25",
         "filmId": "the_hunger_games_sunrise",
         "theatre": "Космос",
         "cost": 400,
@@ -54,17 +81,35 @@
         "buyLink": null
     },
     {
-        "date": "09.12",
-        "time": "19:00",
-        "filmId": "vershina",
+        "date": "10.12",
+        "time": "16:50",
+        "filmId": "elki_13",
         "theatre": "Космос",
         "cost": 400,
         "is3d": false,
         "buyLink": null
     },
     {
-        "date": "09.12",
-        "time": "21:05",
+        "date": "10.12",
+        "time": "18:35",
+        "filmId": "ochen_skazochnye_dela",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "10.12",
+        "time": "20:50",
         "filmId": "godzilla_minus_zero",
         "theatre": "Космос",
         "cost": 400,
@@ -72,11 +117,578 @@
         "buyLink": null
     },
     {
-        "date": "09.12",
-        "time": "21:15",
+        "date": "10.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "09:30",
+        "filmId": "79178",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "11:10",
+        "filmId": "nutcracker_the_untold_story",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 360,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "13:15",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "14:25",
+        "filmId": "ebenezer",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "15:00",
+        "filmId": "maserati_the_brothers",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "16:25",
+        "filmId": "the_hunger_games_sunrise",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "16:50",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "18:35",
         "filmId": "ochen_skazochnye_dela",
         "theatre": "Космос",
         "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "20:50",
+        "filmId": "godzilla_minus_zero",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "11.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "09:30",
+        "filmId": "79178",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "11:10",
+        "filmId": "nutcracker_the_untold_story",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "13:15",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "14:25",
+        "filmId": "ebenezer",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "15:00",
+        "filmId": "maserati_the_brothers",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "16:25",
+        "filmId": "the_hunger_games_sunrise",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "16:50",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "18:35",
+        "filmId": "ochen_skazochnye_dela",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "20:50",
+        "filmId": "godzilla_minus_zero",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "12.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "09:30",
+        "filmId": "79178",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "11:10",
+        "filmId": "nutcracker_the_untold_story",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "13:15",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "14:25",
+        "filmId": "ebenezer",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "15:00",
+        "filmId": "maserati_the_brothers",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "16:25",
+        "filmId": "the_hunger_games_sunrise",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "16:50",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "18:35",
+        "filmId": "ochen_skazochnye_dela",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "20:50",
+        "filmId": "godzilla_minus_zero",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "13.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 360,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "14:25",
+        "filmId": "ebenezer",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "16:25",
+        "filmId": "the_hunger_games_sunrise",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "14.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 360,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "14:25",
+        "filmId": "ebenezer",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "16:25",
+        "filmId": "the_hunger_games_sunrise",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "15.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "09:20",
+        "filmId": "elki_13",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "11:00",
+        "filmId": "reisen_mot_nord",
+        "theatre": "Космос",
+        "cost": 350,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "12:35",
+        "filmId": "the_cat_in_the_hat",
+        "theatre": "Космос",
+        "cost": 360,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "14:25",
+        "filmId": "ebenezer",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "16:25",
+        "filmId": "the_hunger_games_sunrise",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "19:20",
+        "filmId": "focker_inlaw",
+        "theatre": "Космос",
+        "cost": 400,
+        "is3d": false,
+        "buyLink": null
+    },
+    {
+        "date": "16.12",
+        "time": "21:10",
+        "filmId": "vershina",
+        "theatre": "Космос",
+        "cost": 500,
         "is3d": false,
         "buyLink": null
     }

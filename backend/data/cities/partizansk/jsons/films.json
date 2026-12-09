@@ -1,117 +1,5 @@
 [
     {
-        "filmId": "wildwood",
-        "name": "Ведьмин лес",
-        "rating": 18,
-        "genres": [
-            "мультфильм",
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "nutcracker_the_untold_story",
-        "name": "Щелкунчик и Крысиный король",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "мюзикл",
-            "семейный"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "rozhdenie_imperii",
-        "name": "Рождение империи",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 140
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "79178",
-        "name": "Сказочные выходные",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "комедия",
-            "фэнтези",
-            "приключения"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
         "filmId": "lilja",
         "name": "Лиля",
         "rating": 18,
@@ -120,92 +8,6 @@
             "биография"
         ],
         "length": 145
-    },
-    {
-        "filmId": "dedmobil",
-        "name": "Дедмобиль",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "diva",
-        "name": "Дива",
-        "rating": 16,
-        "genres": [
-            "драма",
-            "фэнтези"
-        ],
-        "length": 125
-    },
-    {
-        "filmId": "vershina",
-        "name": "Вершина",
-        "rating": 18,
-        "genres": [
-            "триллер",
-            "драма"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "bridget_joness_diary",
-        "name": "Дневник Бриджит Джонс",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "мелодрама",
-            "драма"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "harry_potter_6",
-        "name": "Гарри Поттер и Принц-полукровка",
-        "rating": 16,
-        "genres": [
-            "фэнтези",
-            "мелодрама",
-            "драма",
-            "приключения",
-            "детектив"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "you_can_see_everything",
-        "name": "Увидеть всё",
-        "rating": 18,
-        "genres": [
-            "документальный",
-            "биография"
-        ],
-        "length": 175
-    },
-    {
-        "filmId": "the_rivals_of_amziah_king",
-        "name": "Гнев улья",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия",
-            "детектив",
-            "криминал",
-            "музыка"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "tenung",
-        "name": "Женщина в черном. Восставшая",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
     },
     {
         "filmId": "steps",
@@ -231,6 +33,17 @@
         "length": -1
     },
     {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
         "filmId": "elki_13",
         "name": "Ёлки 13",
         "rating": 12,
@@ -239,6 +52,59 @@
             "семейный"
         ],
         "length": -1
+    },
+    {
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "rozhdenie_imperii",
+        "name": "Рождение империи",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 140
+    },
+    {
+        "filmId": "nutcracker_the_untold_story",
+        "name": "Щелкунчик и Крысиный король",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "мюзикл",
+            "семейный"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "diva",
+        "name": "Дива",
+        "rating": 16,
+        "genres": [
+            "драма",
+            "фэнтези"
+        ],
+        "length": 125
+    },
+    {
+        "filmId": "dedmobil",
+        "name": "Дедмобиль",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
     },
     {
         "filmId": "reisen_mot_nord",
@@ -253,6 +119,20 @@
         "length": 85
     },
     {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 150
+    },
+    {
         "filmId": "twilight_saga_breaking_dawn",
         "name": "Сумерки. Сага. Рассвет: Часть 1",
         "rating": 18,
@@ -265,6 +145,18 @@
         "length": 122
     },
     {
+        "filmId": "79178",
+        "name": "Сказочные выходные",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
+    },
+    {
         "filmId": "yugly",
         "name": "Дворняшка",
         "rating": 6,
@@ -275,6 +167,37 @@
             "семейный"
         ],
         "length": 85
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
+        "filmId": "wildwood",
+        "name": "Ведьмин лес",
+        "rating": 18,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 130
     },
     {
         "filmId": "november_1963",
@@ -300,6 +223,17 @@
             "приключения"
         ],
         "length": 70
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
     },
     {
         "filmId": "ink",
@@ -362,6 +296,17 @@
             "драма"
         ],
         "length": 100
+    },
+    {
+        "filmId": "harry_potter_and_the_order_",
+        "name": "Гарри Поттер и Орден Феникса",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 135
     },
     {
         "filmId": "16754",
@@ -440,9 +385,11 @@
     {
         "filmId": "79805",
         "name": "Салават Юлаев — Адмирал. Прямая трансляция (Фонбет Чемпионат КХЛ 2026/2027)",
-        "rating": 0,
-        "genres": [],
-        "length": -1
+        "rating": 6,
+        "genres": [
+            "прямая трансляция"
+        ],
+        "length": 122
     },
     {
         "filmId": "_apartment_",
@@ -458,9 +405,11 @@
     {
         "filmId": "79806",
         "name": "Сибирь — Адмирал. Прямая трансляция (Фонбет Чемпионат КХЛ 2026/2027)",
-        "rating": 0,
-        "genres": [],
-        "length": -1
+        "rating": 6,
+        "genres": [
+            "прямая трансляция"
+        ],
+        "length": 122
     },
     {
         "filmId": "79339",

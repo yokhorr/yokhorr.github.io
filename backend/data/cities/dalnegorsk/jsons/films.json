@@ -1,34 +1,60 @@
 [
     {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
+        "filmId": "reisen_mot_nord",
+        "name": "Кай и Герда: Путешествие к Снежной королеве",
+        "rating": 6,
         "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
+            "мультфильм",
+            "приключения",
             "комедия",
             "фэнтези"
         ],
-        "length": 110
+        "length": 85
     },
     {
-        "filmId": "diva",
-        "name": "Дива",
-        "rating": 16,
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
         "genres": [
             "драма",
-            "фэнтези"
+            "биография",
+            "спорт"
         ],
-        "length": 125
+        "length": -1
+    },
+    {
+        "filmId": "79178",
+        "name": "Сказочные выходные",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "twilight_saga_breaking_dawn",
+        "name": "Сумерки. Сага. Рассвет: Часть 1",
+        "rating": 18,
+        "genres": [
+            "фэнтези",
+            "триллер",
+            "драма",
+            "мелодрама"
+        ],
+        "length": 122
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -45,14 +71,13 @@
         "length": 150
     },
     {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
         "rating": 18,
         "genres": [
-            "драма",
-            "биография",
-            "спорт"
+            "комедия",
+            "фэнтези"
         ],
-        "length": -1
+        "length": 110
     }
 ]

@@ -1,107 +1,5 @@
 [
     {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "vershina",
-        "name": "Вершина",
-        "rating": 18,
-        "genres": [
-            "триллер",
-            "драма"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "rozhdenie_imperii",
-        "name": "Рождение империи",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 140
-    },
-    {
-        "filmId": "garri_potter_i_kubok_ognja",
-        "name": "Гарри Поттер и Кубок огня",
-        "rating": 16,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "nutcracker_the_untold_story",
-        "name": "Щелкунчик и Крысиный король",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "мюзикл",
-            "семейный"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "how_to_rob_a_bank",
-        "name": "Как ограбить банк",
-        "rating": 16,
-        "genres": [
-            "боевик",
-            "триллер",
-            "драма",
-            "комедия",
-            "криминал"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": -1
-    },
-    {
         "filmId": "steps",
         "name": "Сводные сёстры",
         "rating": 6,
@@ -128,6 +26,17 @@
         "length": 85
     },
     {
+        "filmId": "nutcracker_the_untold_story",
+        "name": "Щелкунчик и Крысиный король",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "мюзикл",
+            "семейный"
+        ],
+        "length": 110
+    },
+    {
         "filmId": "elki_13",
         "name": "Ёлки 13",
         "rating": 12,
@@ -148,6 +57,27 @@
             "приключения"
         ],
         "length": -1
+    },
+    {
+        "filmId": "vershina",
+        "name": "Вершина",
+        "rating": 18,
+        "genres": [
+            "триллер",
+            "драма"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
     },
     {
         "filmId": "harry_potter_and_the_order_",
@@ -181,6 +111,41 @@
             "комедия"
         ],
         "length": 105
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 150
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
     },
     {
         "filmId": "padshij",
