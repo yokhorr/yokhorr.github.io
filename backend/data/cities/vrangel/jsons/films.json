@@ -1,5 +1,16 @@
 [
     {
+        "filmId": "rozhdenie_imperii",
+        "name": "Рождение империи",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 140
+    },
+    {
         "filmId": "lilja",
         "name": "Лиля",
         "rating": 18,
@@ -30,7 +41,7 @@
         "genres": [
             "триллер"
         ],
-        "length": -1
+        "length": 122
     },
     {
         "filmId": "ebenezer",
@@ -51,7 +62,7 @@
             "комедия",
             "семейный"
         ],
-        "length": -1
+        "length": 85
     },
     {
         "filmId": "alexandr_i",
@@ -63,17 +74,6 @@
             "драма"
         ],
         "length": 110
-    },
-    {
-        "filmId": "rozhdenie_imperii",
-        "name": "Рождение империи",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 140
     },
     {
         "filmId": "nutcracker_the_untold_story",
@@ -145,7 +145,7 @@
         "length": 122
     },
     {
-        "filmId": "79178",
+        "filmId": "skazochnye_vyhodnye",
         "name": "Сказочные выходные",
         "rating": 6,
         "genres": [
@@ -154,7 +154,7 @@
             "фэнтези",
             "приключения"
         ],
-        "length": -1
+        "length": 80
     },
     {
         "filmId": "yugly",
@@ -233,7 +233,7 @@
             "биография",
             "спорт"
         ],
-        "length": -1
+        "length": 90
     },
     {
         "filmId": "ink",
@@ -244,7 +244,7 @@
             "драма",
             "биография"
         ],
-        "length": -1
+        "length": 122
     },
     {
         "filmId": "the_odyssey",
@@ -256,25 +256,6 @@
             "приключения"
         ],
         "length": 170
-    },
-    {
-        "filmId": "volchek",
-        "name": "Волчек",
-        "rating": 16,
-        "genres": [
-            "документальный",
-            "биография"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "79291",
-        "name": "«Голодные игры. Как антиутопия стала шоу» — Лекция Ксении Бариновой",
-        "rating": 16,
-        "genres": [
-            "лекция"
-        ],
-        "length": 122
     },
     {
         "filmId": "interstellar",
@@ -296,6 +277,19 @@
             "драма"
         ],
         "length": 100
+    },
+    {
+        "filmId": "hexed",
+        "name": "Билли и мир магии",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 110
     },
     {
         "filmId": "harry_potter_and_the_order_",
@@ -435,13 +429,13 @@
     {
         "filmId": "basta_nachalo_igry",
         "name": "Баста. Начало игры",
-        "rating": 12,
+        "rating": 18,
         "genres": [
             "драма",
             "музыка",
             "биография"
         ],
-        "length": -1
+        "length": 122
     },
     {
         "filmId": "the_nightmare_before_christmas",
@@ -493,5 +487,48 @@
             "семейный"
         ],
         "length": 103
+    },
+    {
+        "filmId": "cheburashka_3",
+        "name": "Чебурашка 3",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "umka",
+        "name": "Умка",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "volshebnik_velikij_i_uzhasnyj",
+        "name": "Волшебник Изумрудного города. Великий и ужасный",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "hottabych",
+        "name": "Хоттабыч",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
     }
 ]
