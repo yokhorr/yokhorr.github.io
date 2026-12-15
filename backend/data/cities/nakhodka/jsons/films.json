@@ -1,47 +1,5 @@
 [
     {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "the_man_with_the_bag",
-        "name": "Человек с мешком",
-        "rating": 16,
-        "genres": [
-            "фэнтези",
-            "боевик",
-            "комедия",
-            "семейный"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "padshij",
-        "name": "Падший",
-        "rating": 18,
-        "genres": [
-            "триллер"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
         "filmId": "ochen_skazochnye_dela",
         "name": "Очень сказочные дела",
         "rating": 18,
@@ -71,6 +29,15 @@
             "фэнтези"
         ],
         "length": 50
+    },
+    {
+        "filmId": "padshij",
+        "name": "Падший",
+        "rating": 18,
+        "genres": [
+            "триллер"
+        ],
+        "length": 122
     },
     {
         "filmId": "skazochnye_vyhodnye",
@@ -123,6 +90,16 @@
         "length": 115
     },
     {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
         "filmId": "maserati_the_brothers",
         "name": "Мазерати",
         "rating": 18,
@@ -142,6 +119,17 @@
             "фэнтези"
         ],
         "length": 125
+    },
+    {
+        "filmId": "alexandr_i",
+        "name": "Александр I",
+        "rating": 12,
+        "genres": [
+            "история",
+            "биография",
+            "драма"
+        ],
+        "length": 110
     },
     {
         "filmId": "wildwood",
@@ -166,6 +154,18 @@
             "мелодрама"
         ],
         "length": 122
+    },
+    {
+        "filmId": "the_man_with_the_bag",
+        "name": "Человек с мешком",
+        "rating": 16,
+        "genres": [
+            "фэнтези",
+            "боевик",
+            "комедия",
+            "семейный"
+        ],
+        "length": 110
     },
     {
         "filmId": "ink",
