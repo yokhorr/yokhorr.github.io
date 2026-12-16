@@ -1,15 +1,68 @@
 [
     {
-        "filmId": "skazochnye_vyhodnye",
-        "name": "Сказочные выходные",
+        "filmId": "tri_kota_dalnie_strany",
+        "name": "Три кота. Дальние страны",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 65
+    },
+    {
+        "filmId": "tri_bogatyrja_i_gusilebedi",
+        "name": "Три богатыря и гуси-лебеди",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "семейный"
+        ],
+        "length": 80
+    },
+    {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
         "rating": 6,
         "genres": [
             "семейный",
-            "комедия",
-            "фэнтези",
             "приключения"
         ],
-        "length": 80
+        "length": 95
+    },
+    {
+        "filmId": "79428",
+        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 50
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "the_mongoose",
+        "name": "Мангуст",
+        "rating": 18,
+        "genres": [
+            "биография",
+            "драма"
+        ],
+        "length": 100
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -26,113 +79,14 @@
         "length": 150
     },
     {
-        "filmId": "the_rivals_of_amziah_king",
-        "name": "Гнев улья",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия",
-            "детектив",
-            "криминал",
-            "музыка"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
+        "filmId": "bad_day",
+        "name": "День наперекосяк",
         "rating": 12,
         "genres": [
             "комедия",
-            "семейный"
+            "боевик"
         ],
-        "length": 85
-    },
-    {
-        "filmId": "79428",
-        "name": "МУЛЬТ в кино. Выпуск №202. В поисках чуда",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 50
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "diva",
-        "name": "Дива",
-        "rating": 16,
-        "genres": [
-            "драма",
-            "фэнтези"
-        ],
-        "length": 125
-    },
-    {
-        "filmId": "alexandr_i",
-        "name": "Александр I",
-        "rating": 12,
-        "genres": [
-            "история",
-            "биография",
-            "драма"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "wildwood",
-        "name": "Ведьмин лес",
-        "rating": 18,
-        "genres": [
-            "мультфильм",
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 130
-    },
-    {
-        "filmId": "padshij",
-        "name": "Падший",
-        "rating": 18,
-        "genres": [
-            "триллер"
-        ],
-        "length": 122
+        "length": 102
     },
     {
         "filmId": "twilight_saga_breaking_dawn",
@@ -147,34 +101,11 @@
         "length": 122
     },
     {
-        "filmId": "the_man_with_the_bag",
-        "name": "Человек с мешком",
-        "rating": 16,
-        "genres": [
-            "фэнтези",
-            "боевик",
-            "комедия",
-            "семейный"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "ink",
-        "name": "Чернила",
+        "filmId": "padshij",
+        "name": "Падший",
         "rating": 18,
         "genres": [
-            "триллер",
-            "драма",
-            "биография"
+            "триллер"
         ],
         "length": 122
     },
@@ -187,5 +118,69 @@
             "драма"
         ],
         "length": 100
+    },
+    {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
+        "filmId": "the_man_with_the_bag",
+        "name": "Человек с мешком",
+        "rating": 16,
+        "genres": [
+            "фэнтези",
+            "боевик",
+            "комедия",
+            "семейный"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "ink",
+        "name": "Чернила",
+        "rating": 18,
+        "genres": [
+            "триллер",
+            "драма",
+            "биография"
+        ],
+        "length": 122
     }
 ]

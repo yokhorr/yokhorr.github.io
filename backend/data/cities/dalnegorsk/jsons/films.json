@@ -1,27 +1,36 @@
 [
     {
-        "filmId": "skazochnye_vyhodnye",
-        "name": "Сказочные выходные",
+        "filmId": "tri_kota_dalnie_strany",
+        "name": "Три кота. Дальние страны",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 65
+    },
+    {
+        "filmId": "tri_bogatyrja_i_gusilebedi",
+        "name": "Три богатыря и гуси-лебеди",
         "rating": 6,
         "genres": [
-            "семейный",
-            "комедия",
-            "фэнтези",
-            "приключения"
+            "мультфильм",
+            "приключения",
+            "семейный"
         ],
         "length": 80
     },
     {
-        "filmId": "twilight_saga_breaking_dawn",
-        "name": "Сумерки. Сага. Рассвет: Часть 1",
-        "rating": 18,
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
         "genres": [
-            "фэнтези",
-            "триллер",
-            "драма",
-            "мелодрама"
+            "семейный",
+            "приключения"
         ],
-        "length": 122
+        "length": 95
     },
     {
         "filmId": "elki_13",
@@ -32,20 +41,6 @@
             "семейный"
         ],
         "length": 85
-    },
-    {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
     },
     {
         "filmId": "ochen_skazochnye_dela",
