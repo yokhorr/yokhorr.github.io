@@ -10,33 +10,15 @@
         "length": 85
     },
     {
-        "filmId": "79191",
-        "name": "ДримКвил. Корпорация грез",
-        "rating": 18,
+        "filmId": "hexed",
+        "name": "Билли и мир магии",
+        "rating": 6,
         "genres": [
-            "фантастика",
-            "триллер"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
+            "мультфильм",
+            "фэнтези",
             "комедия",
-            "фэнтези"
+            "приключения",
+            "семейный"
         ],
         "length": 110
     },
@@ -49,71 +31,6 @@
             "приключения"
         ],
         "length": 95
-    },
-    {
-        "filmId": "padshij",
-        "name": "Падший",
-        "rating": 18,
-        "genres": [
-            "триллер"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "pembantaian_dukun_santet",
-        "name": "Астрал. Ритуал Сантет",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "hexed",
-        "name": "Билли и мир магии",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "фэнтези",
-            "комедия",
-            "приключения",
-            "семейный"
-        ],
-        "length": 110
     },
     {
         "filmId": "tri_kota_dalnie_strany",
@@ -152,6 +69,20 @@
         "length": 125
     },
     {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 150
+    },
+    {
         "filmId": "reisen_mot_nord",
         "name": "Кай и Герда: Путешествие к Снежной королеве",
         "rating": 6,
@@ -176,6 +107,17 @@
         "length": 122
     },
     {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
         "filmId": "lilja",
         "name": "Лиля",
         "rating": 18,
@@ -184,6 +126,17 @@
             "биография"
         ],
         "length": 145
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": 90
     },
     {
         "filmId": "arkipelag",
@@ -195,6 +148,15 @@
             "триллер"
         ],
         "length": 110
+    },
+    {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
     },
     {
         "filmId": "harry_potter_6",
@@ -241,6 +203,16 @@
         "length": 100
     },
     {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
         "filmId": "street_fighter",
         "name": "Уличный боец",
         "rating": 16,
@@ -266,6 +238,34 @@
         "rating": 6,
         "genres": [
             "прямая трансляция"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "79191",
+        "name": "ДримКвил. Корпорация грез",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "триллер"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "padshij",
+        "name": "Падший",
+        "rating": 18,
+        "genres": [
+            "триллер"
         ],
         "length": 122
     },
