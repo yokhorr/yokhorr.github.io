@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
         "filmId": "tri_kota_dalnie_strany",
         "name": "Три кота. Дальние страны",
         "rating": 0,
@@ -22,17 +32,16 @@
         "length": 95
     },
     {
-        "filmId": "hexed",
-        "name": "Билли и мир магии",
+        "filmId": "reisen_mot_nord",
+        "name": "Кай и Герда: Путешествие к Снежной королеве",
         "rating": 6,
         "genres": [
             "мультфильм",
-            "фэнтези",
-            "комедия",
             "приключения",
-            "семейный"
+            "комедия",
+            "фэнтези"
         ],
-        "length": 110
+        "length": 85
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -46,16 +55,17 @@
         "length": 80
     },
     {
-        "filmId": "reisen_mot_nord",
-        "name": "Кай и Герда: Путешествие к Снежной королеве",
+        "filmId": "hexed",
+        "name": "Билли и мир магии",
         "rating": 6,
         "genres": [
             "мультфильм",
-            "приключения",
+            "фэнтези",
             "комедия",
-            "фэнтези"
+            "приключения",
+            "семейный"
         ],
-        "length": 85
+        "length": 110
     },
     {
         "filmId": "elki_13",
@@ -113,15 +123,5 @@
             "комедия"
         ],
         "length": 105
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
     }
 ]
