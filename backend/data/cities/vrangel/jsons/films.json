@@ -1,36 +1,5 @@
 [
     {
-        "filmId": "the_mongoose",
-        "name": "Мангуст",
-        "rating": 18,
-        "genres": [
-            "биография",
-            "драма"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "maserati_the_brothers",
-        "name": "Мазерати",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "биография",
-            "спорт"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
-    },
-    {
         "filmId": "elki_13",
         "name": "Ёлки 13",
         "rating": 12,
@@ -39,101 +8,6 @@
             "семейный"
         ],
         "length": 85
-    },
-    {
-        "filmId": "79191",
-        "name": "ДримКвил. Корпорация грез",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "триллер"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "sen_to_chihiro_no_kamikakushi",
-        "name": "Унесённые призраками",
-        "rating": 12,
-        "genres": [
-            "аниме",
-            "мультфильм",
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 125
-    },
-    {
-        "filmId": "pembantaian_dukun_santet",
-        "name": "Астрал. Ритуал Сантет",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "na_hod_nogi",
-        "name": "На ход ноги",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "padshij",
-        "name": "Падший",
-        "rating": 18,
-        "genres": [
-            "триллер"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
     },
     {
         "filmId": "hexed",
@@ -161,6 +35,16 @@
         "length": 65
     },
     {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
         "filmId": "tri_bogatyrja_i_gusilebedi",
         "name": "Три богатыря и гуси-лебеди",
         "rating": 6,
@@ -182,6 +66,20 @@
             "мелодрама"
         ],
         "length": 122
+    },
+    {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 150
     },
     {
         "filmId": "reisen_mot_nord",
@@ -206,6 +104,19 @@
         "length": 145
     },
     {
+        "filmId": "sen_to_chihiro_no_kamikakushi",
+        "name": "Унесённые призраками",
+        "rating": 12,
+        "genres": [
+            "аниме",
+            "мультфильм",
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 125
+    },
+    {
         "filmId": "arkipelag",
         "name": "Взрослые под присмотром",
         "rating": 18,
@@ -215,6 +126,37 @@
             "триллер"
         ],
         "length": 110
+    },
+    {
+        "filmId": "maserati_the_brothers",
+        "name": "Мазерати",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "биография",
+            "спорт"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
     },
     {
         "filmId": "harry_potter_6",
@@ -251,6 +193,16 @@
         "length": 170
     },
     {
+        "filmId": "the_mongoose",
+        "name": "Мангуст",
+        "rating": 18,
+        "genres": [
+            "биография",
+            "драма"
+        ],
+        "length": 100
+    },
+    {
         "filmId": "_apartment_",
         "name": "Квартира",
         "rating": 16,
@@ -260,6 +212,16 @@
             "комедия"
         ],
         "length": 125
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
     },
     {
         "filmId": "street_fighter",
@@ -282,6 +244,16 @@
         "length": 170
     },
     {
+        "filmId": "79191",
+        "name": "ДримКвил. Корпорация грез",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "триллер"
+        ],
+        "length": 90
+    },
+    {
         "filmId": "79806",
         "name": "Сибирь — Адмирал. Прямая трансляция (Фонбет Чемпионат КХЛ 2026/2027)",
         "rating": 6,
@@ -289,6 +261,34 @@
             "прямая трансляция"
         ],
         "length": 122
+    },
+    {
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "padshij",
+        "name": "Падший",
+        "rating": 18,
+        "genres": [
+            "триллер"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "na_hod_nogi",
+        "name": "На ход ноги",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 90
     },
     {
         "filmId": "79339",
@@ -435,5 +435,16 @@
             "приключения"
         ],
         "length": -1
+    },
+    {
+        "filmId": "79852",
+        "name": "Ночь у Мод",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "мелодрама",
+            "комедия"
+        ],
+        "length": 110
     }
 ]
