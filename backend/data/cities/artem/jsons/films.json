@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
         "filmId": "hexed",
         "name": "Билли и мир магии",
         "rating": 6,
@@ -11,27 +21,6 @@
             "семейный"
         ],
         "length": 110
-    },
-    {
-        "filmId": "tri_bogatyrja_i_gusilebedi",
-        "name": "Три богатыря и гуси-лебеди",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "семейный"
-        ],
-        "length": 80
-    },
-    {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
     },
     {
         "filmId": "tri_kota_dalnie_strany",
@@ -46,14 +35,15 @@
         "length": 65
     },
     {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
+        "filmId": "tri_bogatyrja_i_gusilebedi",
+        "name": "Три богатыря и гуси-лебеди",
+        "rating": 6,
         "genres": [
-            "комедия",
+            "мультфильм",
+            "приключения",
             "семейный"
         ],
-        "length": 85
+        "length": 80
     },
     {
         "filmId": "harry_potter_6",
@@ -67,6 +57,16 @@
             "детектив"
         ],
         "length": 150
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -83,6 +83,15 @@
         "length": 150
     },
     {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
         "filmId": "ebenezer",
         "name": "Скрудж",
         "rating": 12,
@@ -94,15 +103,6 @@
         "length": 115
     },
     {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
         "filmId": "ochen_skazochnye_dela",
         "name": "Очень сказочные дела",
         "rating": 18,
@@ -111,5 +111,59 @@
             "фэнтези"
         ],
         "length": 110
+    },
+    {
+        "filmId": "harry_potter_and_the_deathly_",
+        "name": "Гарри Поттер и Дары смерти: Часть 1",
+        "rating": 16,
+        "genres": [
+            "боевик",
+            "фэнтези",
+            "приключения",
+            "детектив"
+        ],
+        "length": 130
+    },
+    {
+        "filmId": "harry_potter_and_the_deathly_i",
+        "name": "Гарри Поттер и Дары смерти: Часть 2",
+        "rating": 16,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "детектив"
+        ],
+        "length": 145
+    },
+    {
+        "filmId": "dune_part_two",
+        "name": "Дюна: Часть вторая",
+        "rating": 12,
+        "genres": [
+            "фантастика",
+            "боевик",
+            "драма"
+        ],
+        "length": 165
+    },
+    {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
     }
 ]
