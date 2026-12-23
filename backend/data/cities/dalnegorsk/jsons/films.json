@@ -1,17 +1,5 @@
 [
     {
-        "filmId": "tri_kota_dalnie_strany",
-        "name": "Три кота. Дальние страны",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 65
-    },
-    {
         "filmId": "tri_bogatyrja_i_gusilebedi",
         "name": "Три богатыря и гуси-лебеди",
         "rating": 6,
@@ -31,6 +19,29 @@
             "приключения"
         ],
         "length": 95
+    },
+    {
+        "filmId": "tri_kota_dalnie_strany",
+        "name": "Три кота. Дальние страны",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 65
+    },
+    {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
     },
     {
         "filmId": "elki_13",
