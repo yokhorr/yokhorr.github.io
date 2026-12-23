@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
         "filmId": "tri_bogatyrja_i_gusilebedi",
         "name": "Три богатыря и гуси-лебеди",
         "rating": 6,
@@ -9,16 +19,6 @@
             "семейный"
         ],
         "length": 80
-    },
-    {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
     },
     {
         "filmId": "tri_kota_dalnie_strany",

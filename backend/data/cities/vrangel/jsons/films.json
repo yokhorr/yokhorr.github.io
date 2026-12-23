@@ -1,34 +1,5 @@
 [
     {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
-        "filmId": "padshij",
-        "name": "Падший",
-        "rating": 18,
-        "genres": [
-            "триллер"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
         "filmId": "elki_13",
         "name": "Ёлки 13",
         "rating": 12,
@@ -37,35 +8,6 @@
             "семейный"
         ],
         "length": 85
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "pembantaian_dukun_santet",
-        "name": "Астрал. Ритуал Сантет",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
-    },
-    {
-        "filmId": "na_hod_nogi",
-        "name": "На ход ноги",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 90
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -198,6 +140,17 @@
         "length": 125
     },
     {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
         "filmId": "harry_potter_and_the_deathly_",
         "name": "Гарри Поттер и Дары смерти: Часть 1",
         "rating": 16,
@@ -243,6 +196,15 @@
         "length": 75
     },
     {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
         "filmId": "interstellar",
         "name": "Интерстеллар",
         "rating": 16,
@@ -273,6 +235,25 @@
             "драма"
         ],
         "length": 75
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
     },
     {
         "filmId": "56704",
@@ -408,5 +389,18 @@
             "комедия"
         ],
         "length": 70
+    },
+    {
+        "filmId": "dune_part_three",
+        "name": "Дюна: Часть третья",
+        "rating": 16,
+        "genres": [
+            "фантастика",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 140
     }
 ]
