@@ -1,51 +1,5 @@
 [
     {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
         "filmId": "elki_13",
         "name": "Ёлки 13",
         "rating": 12,
@@ -54,37 +8,6 @@
             "семейный"
         ],
         "length": 85
-    },
-    {
-        "filmId": "mis_adventures_of_cliff_booth",
-        "name": "Новые похождения Клиффа Бута",
-        "rating": 18,
-        "genres": [
-            "боевик",
-            "триллер",
-            "драма",
-            "комедия",
-            "криминал"
-        ],
-        "length": 140
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "pembantaian_dukun_santet",
-        "name": "Астрал. Ритуал Сантет",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
     },
     {
         "filmId": "zima_v_prostokvashino",
@@ -106,6 +29,17 @@
             "семейный"
         ],
         "length": 80
+    },
+    {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
     },
     {
         "filmId": "tri_kota_dalnie_strany",
@@ -145,6 +79,20 @@
         "length": 110
     },
     {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
+            "приключения"
+        ],
+        "length": 150
+    },
+    {
         "filmId": "steps",
         "name": "Сводные сёстры",
         "rating": 6,
@@ -169,6 +117,17 @@
         "length": 80
     },
     {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
         "filmId": "reisen_mot_nord",
         "name": "Кай и Герда: Путешествие к Снежной королеве",
         "rating": 6,
@@ -179,6 +138,19 @@
             "фэнтези"
         ],
         "length": 85
+    },
+    {
+        "filmId": "mis_adventures_of_cliff_booth",
+        "name": "Новые похождения Клиффа Бута",
+        "rating": 18,
+        "genres": [
+            "боевик",
+            "триллер",
+            "драма",
+            "комедия",
+            "криминал"
+        ],
+        "length": 140
     },
     {
         "filmId": "lilja",
@@ -289,6 +261,34 @@
             "драма"
         ],
         "length": 75
+    },
+    {
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "ochen_skazochnye_dela",
+        "name": "Очень сказочные дела",
+        "rating": 18,
+        "genres": [
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "focker_inlaw",
+        "name": "Знакомство с Факерами: Новая глава",
+        "rating": 16,
+        "genres": [
+            "комедия"
+        ],
+        "length": 105
     },
     {
         "filmId": "14362",

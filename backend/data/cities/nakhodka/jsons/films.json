@@ -1,15 +1,5 @@
 [
     {
-        "filmId": "bad_day",
-        "name": "День наперекосяк",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "боевик"
-        ],
-        "length": 102
-    },
-    {
         "filmId": "basta_nachalo_igry",
         "name": "Баста. Начало игры",
         "rating": 18,
@@ -148,5 +138,15 @@
             "спорт"
         ],
         "length": 90
+    },
+    {
+        "filmId": "bad_day",
+        "name": "День наперекосяк",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "боевик"
+        ],
+        "length": 102
     }
 ]
