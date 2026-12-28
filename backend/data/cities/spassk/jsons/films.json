@@ -1,14 +1,23 @@
 [
     {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
         "genres": [
-            "драма",
-            "музыка",
-            "биография"
+            "семейный",
+            "приключения"
         ],
-        "length": 122
+        "length": 95
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -20,16 +29,6 @@
             "семейный"
         ],
         "length": 80
-    },
-    {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
     },
     {
         "filmId": "tri_kota_dalnie_strany",
@@ -44,13 +43,14 @@
         "length": 65
     },
     {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
         "genres": [
-            "комедия",
-            "семейный"
+            "драма",
+            "музыка",
+            "биография"
         ],
-        "length": 85
+        "length": 122
     }
 ]
