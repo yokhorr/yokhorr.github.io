@@ -1,16 +1,34 @@
 [
     {
-        "filmId": "hexed",
-        "name": "Билли и мир магии",
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
+        "filmId": "tri_bogatyrja_i_gusilebedi",
+        "name": "Три богатыря и гуси-лебеди",
         "rating": 6,
         "genres": [
             "мультфильм",
-            "фэнтези",
-            "комедия",
             "приключения",
             "семейный"
         ],
-        "length": 110
+        "length": 80
     },
     {
         "filmId": "basta_nachalo_igry",
@@ -22,16 +40,6 @@
             "биография"
         ],
         "length": 122
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
     },
     {
         "filmId": "tri_kota_dalnie_strany",
@@ -46,14 +54,79 @@
         "length": 65
     },
     {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
+        "filmId": "79925",
+        "name": "МУЛЬТ в кино. Выпуск №203. Чудеса под ёлкой",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 50
+    },
+    {
+        "filmId": "hexed",
+        "name": "Билли и мир магии",
         "rating": 6,
         "genres": [
-            "семейный",
+            "мультфильм",
+            "фэнтези",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "harry_potter_s01_ep12",
+        "name": "Гарри Поттер и философский камень: 1-2 серии",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "приключения",
+            "семейный"
+        ],
+        "length": 160
+    },
+    {
+        "filmId": "the_hunger_games_sunrise",
+        "name": "Голодные игры: Рассвет жатвы",
+        "rating": 18,
+        "genres": [
+            "фантастика",
+            "фэнтези",
+            "боевик",
+            "триллер",
+            "драма",
             "приключения"
         ],
-        "length": 95
+        "length": 150
+    },
+    {
+        "filmId": "steps",
+        "name": "Сводные сёстры",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "мюзикл",
+            "фэнтези",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "kak_perezhit_brak",
+        "name": "Как пережить брак",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "комедия"
+        ],
+        "length": 80
     },
     {
         "filmId": "ebenezer",
@@ -65,17 +138,6 @@
             "комедия"
         ],
         "length": 115
-    },
-    {
-        "filmId": "tri_bogatyrja_i_gusilebedi",
-        "name": "Три богатыря и гуси-лебеди",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "семейный"
-        ],
-        "length": 80
     },
     {
         "filmId": "reisen_mot_nord",
@@ -90,16 +152,14 @@
         "length": 85
     },
     {
-        "filmId": "harry_potter_s01_ep12",
-        "name": "Гарри Поттер и философский камень: 1-2 серии",
-        "rating": 12,
+        "filmId": "lilja",
+        "name": "Лиля",
+        "rating": 18,
         "genres": [
-            "фэнтези",
             "драма",
-            "приключения",
-            "семейный"
+            "биография"
         ],
-        "length": 160
+        "length": 145
     },
     {
         "filmId": "mis_adventures_of_cliff_booth",
@@ -115,14 +175,14 @@
         "length": 140
     },
     {
-        "filmId": "lilja",
-        "name": "Лиля",
-        "rating": 18,
+        "filmId": "home_alone",
+        "name": "Один дома",
+        "rating": 0,
         "genres": [
-            "драма",
-            "биография"
+            "комедия",
+            "семейный"
         ],
-        "length": 145
+        "length": 103
     },
     {
         "filmId": "twilight_saga_breaking_dawn",
@@ -147,31 +207,6 @@
         "length": 105
     },
     {
-        "filmId": "the_hunger_games_sunrise",
-        "name": "Голодные игры: Рассвет жатвы",
-        "rating": 18,
-        "genres": [
-            "фантастика",
-            "фэнтези",
-            "боевик",
-            "триллер",
-            "драма",
-            "приключения"
-        ],
-        "length": 150
-    },
-    {
-        "filmId": "the_odyssey",
-        "name": "Одиссея",
-        "rating": 18,
-        "genres": [
-            "фэнтези",
-            "боевик",
-            "приключения"
-        ],
-        "length": 170
-    },
-    {
         "filmId": "sen_to_chihiro_no_kamikakushi",
         "name": "Унесённые призраками",
         "rating": 12,
@@ -185,14 +220,15 @@
         "length": 125
     },
     {
-        "filmId": "49386",
-        "name": "Нуреев: Щелкунчик",
-        "rating": 6,
+        "filmId": "the_odyssey",
+        "name": "Одиссея",
+        "rating": 18,
         "genres": [
-            "балет",
-            "фильм-спектакль"
+            "фэнтези",
+            "боевик",
+            "приключения"
         ],
-        "length": 100
+        "length": 170
     },
     {
         "filmId": "interstellar",
@@ -204,15 +240,6 @@
             "приключения"
         ],
         "length": 170
-    },
-    {
-        "filmId": "pembantaian_dukun_santet",
-        "name": "Астрал. Ритуал Сантет",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
     },
     {
         "filmId": "vremena_ljubvi_",
@@ -243,50 +270,13 @@
         "length": 105
     },
     {
-        "filmId": "79925",
-        "name": "МУЛЬТ в кино. Выпуск №203. Чудеса под ёлкой",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 50
-    },
-    {
-        "filmId": "steps",
-        "name": "Сводные сёстры",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "мюзикл",
-            "фэнтези",
-            "комедия",
-            "приключения",
-            "семейный"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "kak_perezhit_brak",
-        "name": "Как пережить брак",
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
         "rating": 18,
         "genres": [
-            "драма",
-            "комедия"
+            "ужасы"
         ],
-        "length": 80
-    },
-    {
-        "filmId": "home_alone",
-        "name": "Один дома",
-        "rating": 0,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 103
+        "length": 90
     },
     {
         "filmId": "umka",
@@ -379,6 +369,17 @@
         "length": 70
     },
     {
+        "filmId": "dune_part_one",
+        "name": "Киноклуб «‎Черемушки»: Дюна: Часть первая",
+        "rating": 12,
+        "genres": [
+            "фантастика",
+            "драма",
+            "приключения"
+        ],
+        "length": 155
+    },
+    {
         "filmId": "dune_part_three",
         "name": "Дюна: Часть третья",
         "rating": 16,
@@ -390,6 +391,17 @@
             "приключения"
         ],
         "length": 140
+    },
+    {
+        "filmId": "avengers_doomsday",
+        "name": "Мстители: Доктор Дум",
+        "rating": 12,
+        "genres": [
+            "фантастика",
+            "боевик",
+            "приключения"
+        ],
+        "length": 165
     },
     {
         "filmId": "turist",
@@ -419,5 +431,15 @@
             "лекция"
         ],
         "length": 122
+    },
+    {
+        "filmId": "the_cider_house_rules",
+        "name": "Киноклуб «‎Черемушки»: Правила виноделов",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "мелодрама"
+        ],
+        "length": 125
     }
 ]

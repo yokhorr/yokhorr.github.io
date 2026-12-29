@@ -1,5 +1,16 @@
 [
     {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
+    },
+    {
         "filmId": "tri_kota_dalnie_strany",
         "name": "Три кота. Дальние страны",
         "rating": 0,
@@ -12,15 +23,25 @@
         "length": 65
     },
     {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
+        "filmId": "tri_bogatyrja_i_gusilebedi",
+        "name": "Три богатыря и гуси-лебеди",
+        "rating": 6,
         "genres": [
-            "драма",
-            "музыка",
-            "биография"
+            "мультфильм",
+            "приключения",
+            "семейный"
         ],
-        "length": 122
+        "length": 80
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
     },
     {
         "filmId": "zima_v_prostokvashino",
@@ -45,17 +66,6 @@
         "length": 50
     },
     {
-        "filmId": "tri_bogatyrja_i_gusilebedi",
-        "name": "Три богатыря и гуси-лебеди",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "приключения",
-            "семейный"
-        ],
-        "length": 80
-    },
-    {
         "filmId": "the_debut",
         "name": "Дебют",
         "rating": 18,
@@ -64,16 +74,6 @@
             "комедия"
         ],
         "length": 105
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
     },
     {
         "filmId": "padshij",
