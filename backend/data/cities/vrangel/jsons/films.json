@@ -10,6 +10,62 @@
         "length": 85
     },
     {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "ebenezer",
+        "name": "Скрудж",
+        "rating": 12,
+        "genres": [
+            "фэнтези",
+            "драма",
+            "комедия"
+        ],
+        "length": 115
+    },
+    {
+        "filmId": "pembantaian_dukun_santet",
+        "name": "Астрал. Ритуал Сантет",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 90
+    },
+    {
+        "filmId": "hexed",
+        "name": "Билли и мир магии",
+        "rating": 6,
+        "genres": [
+            "мультфильм",
+            "фэнтези",
+            "комедия",
+            "приключения",
+            "семейный"
+        ],
+        "length": 110
+    },
+    {
+        "filmId": "tri_kota_dalnie_strany",
+        "name": "Три кота. Дальние страны",
+        "rating": 0,
+        "genres": [
+            "мультфильм",
+            "приключения",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": 65
+    },
+    {
         "filmId": "zima_v_prostokvashino",
         "name": "Зима в Простоквашино",
         "rating": 6,
@@ -31,27 +87,16 @@
         "length": 80
     },
     {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
+        "filmId": "harry_potter_s01_ep12",
+        "name": "Гарри Поттер и философский камень: 1-2 серии",
+        "rating": 12,
         "genres": [
+            "фэнтези",
             "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "tri_kota_dalnie_strany",
-        "name": "Три кота. Дальние страны",
-        "rating": 0,
-        "genres": [
-            "мультфильм",
             "приключения",
-            "комедия",
-            "фэнтези"
+            "семейный"
         ],
-        "length": 65
+        "length": 160
     },
     {
         "filmId": "79925",
@@ -64,31 +109,6 @@
             "фэнтези"
         ],
         "length": 50
-    },
-    {
-        "filmId": "hexed",
-        "name": "Билли и мир магии",
-        "rating": 6,
-        "genres": [
-            "мультфильм",
-            "фэнтези",
-            "комедия",
-            "приключения",
-            "семейный"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "harry_potter_s01_ep12",
-        "name": "Гарри Поттер и философский камень: 1-2 серии",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "приключения",
-            "семейный"
-        ],
-        "length": 160
     },
     {
         "filmId": "the_hunger_games_sunrise",
@@ -105,6 +125,16 @@
         "length": 150
     },
     {
+        "filmId": "home_alone",
+        "name": "Один дома",
+        "rating": 0,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 103
+    },
+    {
         "filmId": "steps",
         "name": "Сводные сёстры",
         "rating": 6,
@@ -119,27 +149,6 @@
         "length": 100
     },
     {
-        "filmId": "kak_perezhit_brak",
-        "name": "Как пережить брак",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия"
-        ],
-        "length": 80
-    },
-    {
-        "filmId": "ebenezer",
-        "name": "Скрудж",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "комедия"
-        ],
-        "length": 115
-    },
-    {
         "filmId": "reisen_mot_nord",
         "name": "Кай и Герда: Путешествие к Снежной королеве",
         "rating": 6,
@@ -152,14 +161,14 @@
         "length": 85
     },
     {
-        "filmId": "lilja",
-        "name": "Лиля",
+        "filmId": "the_debut",
+        "name": "Дебют",
         "rating": 18,
         "genres": [
             "драма",
-            "биография"
+            "комедия"
         ],
-        "length": 145
+        "length": 105
     },
     {
         "filmId": "mis_adventures_of_cliff_booth",
@@ -175,16 +184,6 @@
         "length": 140
     },
     {
-        "filmId": "home_alone",
-        "name": "Один дома",
-        "rating": 0,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 103
-    },
-    {
         "filmId": "twilight_saga_breaking_dawn",
         "name": "Сумерки. Сага. Рассвет: Часть 1",
         "rating": 18,
@@ -197,29 +196,6 @@
         "length": 122
     },
     {
-        "filmId": "the_debut",
-        "name": "Дебют",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "sen_to_chihiro_no_kamikakushi",
-        "name": "Унесённые призраками",
-        "rating": 12,
-        "genres": [
-            "аниме",
-            "мультфильм",
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": 125
-    },
-    {
         "filmId": "the_odyssey",
         "name": "Одиссея",
         "rating": 18,
@@ -229,54 +205,6 @@
             "приключения"
         ],
         "length": 170
-    },
-    {
-        "filmId": "interstellar",
-        "name": "Интерстеллар",
-        "rating": 16,
-        "genres": [
-            "фантастика",
-            "детектив",
-            "приключения"
-        ],
-        "length": 170
-    },
-    {
-        "filmId": "vremena_ljubvi_",
-        "name": "Времена любви",
-        "rating": 18,
-        "genres": [
-            "драма"
-        ],
-        "length": 75
-    },
-    {
-        "filmId": "ochen_skazochnye_dela",
-        "name": "Очень сказочные дела",
-        "rating": 18,
-        "genres": [
-            "комедия",
-            "фэнтези"
-        ],
-        "length": 110
-    },
-    {
-        "filmId": "focker_inlaw",
-        "name": "Знакомство с Факерами: Новая глава",
-        "rating": 16,
-        "genres": [
-            "комедия"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "pembantaian_dukun_santet",
-        "name": "Астрал. Ритуал Сантет",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 90
     },
     {
         "filmId": "umka",

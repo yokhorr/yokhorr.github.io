@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
         "filmId": "tri_kota_dalnie_strany",
         "name": "Три кота. Дальние страны",
         "rating": 0,
@@ -33,14 +43,15 @@
         "length": 85
     },
     {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
         "genres": [
-            "семейный",
-            "приключения"
+            "драма",
+            "музыка",
+            "биография"
         ],
-        "length": 95
+        "length": 122
     },
     {
         "filmId": "harry_potter_s01_ep12",
@@ -53,30 +64,6 @@
             "семейный"
         ],
         "length": 160
-    },
-    {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "mis_adventures_of_cliff_booth",
-        "name": "Новые похождения Клиффа Бута",
-        "rating": 18,
-        "genres": [
-            "боевик",
-            "триллер",
-            "драма",
-            "комедия",
-            "криминал"
-        ],
-        "length": 140
     },
     {
         "filmId": "volshebnik_velikij_i_uzhasnyj",
