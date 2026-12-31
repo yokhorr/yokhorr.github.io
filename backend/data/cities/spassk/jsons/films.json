@@ -1,26 +1,5 @@
 [
     {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
-    },
-    {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
-    },
-    {
         "filmId": "umka",
         "name": "Умка",
         "rating": 6,
@@ -30,6 +9,16 @@
             "приключения"
         ],
         "length": -1
+    },
+    {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
     },
     {
         "filmId": "hottabych",
@@ -62,5 +51,16 @@
             "семейный"
         ],
         "length": -1
+    },
+    {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
     }
 ]

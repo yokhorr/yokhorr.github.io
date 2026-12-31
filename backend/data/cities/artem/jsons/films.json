@@ -1,15 +1,14 @@
 [
     {
-        "filmId": "tri_kota_dalnie_strany",
-        "name": "Три кота. Дальние страны",
-        "rating": 0,
+        "filmId": "umka",
+        "name": "Умка",
+        "rating": 6,
         "genres": [
-            "мультфильм",
-            "приключения",
-            "комедия",
-            "фэнтези"
+            "семейный",
+            "фэнтези",
+            "приключения"
         ],
-        "length": 65
+        "length": -1
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -23,60 +22,6 @@
         "length": 80
     },
     {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "harry_potter_s01_ep12",
-        "name": "Гарри Поттер и философский камень: 1-2 серии",
-        "rating": 12,
-        "genres": [
-            "фэнтези",
-            "драма",
-            "приключения",
-            "семейный"
-        ],
-        "length": 160
-    },
-    {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "umka",
-        "name": "Умка",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "фэнтези",
-            "приключения"
-        ],
-        "length": -1
-    },
-    {
         "filmId": "cheburashka_3",
         "name": "Чебурашка 3",
         "rating": 6,
@@ -86,6 +31,16 @@
             "фэнтези"
         ],
         "length": -1
+    },
+    {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
     },
     {
         "filmId": "volshebnik_velikij_i_uzhasnyj",
@@ -107,6 +62,27 @@
             "приключения"
         ],
         "length": -1
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
     },
     {
         "filmId": "the_caged",

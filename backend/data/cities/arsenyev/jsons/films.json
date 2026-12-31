@@ -10,45 +10,6 @@
         "length": 85
     },
     {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
-    },
-    {
-        "filmId": "the_caged",
-        "name": "Дом-клетка. Спуск к дьяволу",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "lockbox",
-        "name": "Заклятье. Повелитель душ",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 105
-    },
-    {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
-    },
-    {
         "filmId": "tri_bogatyrja_i_gusilebedi",
         "name": "Три богатыря и гуси-лебеди",
         "rating": 6,
@@ -93,6 +54,16 @@
         "length": -1
     },
     {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
         "filmId": "hottabych",
         "name": "Хоттабыч",
         "rating": 6,
@@ -103,8 +74,37 @@
         "length": -1
     },
     {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "lockbox",
+        "name": "Заклятье. Повелитель душ",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 105
+    },
+    {
         "filmId": "kitab_sijjin_dan_illiyyin",
         "name": "Пункт назначения. Семейное проклятие",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "the_caged",
+        "name": "Дом-клетка. Спуск к дьяволу",
         "rating": 18,
         "genres": [
             "ужасы"
