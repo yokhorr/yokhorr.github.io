@@ -1,5 +1,26 @@
 [
     {
+        "filmId": "cheburashka_3",
+        "name": "Чебурашка 3",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "комедия",
+            "фэнтези"
+        ],
+        "length": -1
+    },
+    {
+        "filmId": "hottabych",
+        "name": "Хоттабыч",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения"
+        ],
+        "length": -1
+    },
+    {
         "filmId": "umka",
         "name": "Умка",
         "rating": 6,
@@ -22,17 +43,6 @@
         "length": 80
     },
     {
-        "filmId": "cheburashka_3",
-        "name": "Чебурашка 3",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "комедия",
-            "фэнтези"
-        ],
-        "length": -1
-    },
-    {
         "filmId": "zima_v_prostokvashino",
         "name": "Зима в Простоквашино",
         "rating": 6,
@@ -50,16 +60,6 @@
             "фэнтези",
             "приключения",
             "семейный"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "hottabych",
-        "name": "Хоттабыч",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения"
         ],
         "length": -1
     },
@@ -85,15 +85,6 @@
         "length": 122
     },
     {
-        "filmId": "the_caged",
-        "name": "Дом-клетка. Спуск к дьяволу",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 100
-    },
-    {
         "filmId": "lockbox",
         "name": "Заклятье. Повелитель душ",
         "rating": 18,
@@ -105,6 +96,15 @@
     {
         "filmId": "kitab_sijjin_dan_illiyyin",
         "name": "Пункт назначения. Семейное проклятие",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "the_caged",
+        "name": "Дом-клетка. Спуск к дьяволу",
         "rating": 18,
         "genres": [
             "ужасы"

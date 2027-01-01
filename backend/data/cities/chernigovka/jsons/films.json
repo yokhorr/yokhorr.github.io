@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
+    },
+    {
         "filmId": "umka",
         "name": "Умка",
         "rating": 6,
@@ -52,15 +62,5 @@
             "биография"
         ],
         "length": 122
-    },
-    {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
-        "rating": 6,
-        "genres": [
-            "семейный",
-            "приключения"
-        ],
-        "length": 95
     }
 ]
