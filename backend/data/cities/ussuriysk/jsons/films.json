@@ -1,5 +1,15 @@
 [
     {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
         "filmId": "umka",
         "name": "Умка",
         "rating": 6,
@@ -8,7 +18,7 @@
             "фэнтези",
             "приключения"
         ],
-        "length": -1
+        "length": 105
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -30,7 +40,7 @@
             "комедия",
             "фэнтези"
         ],
-        "length": -1
+        "length": 105
     },
     {
         "filmId": "volshebnik_velikij_i_uzhasnyj",
@@ -41,7 +51,7 @@
             "приключения",
             "семейный"
         ],
-        "length": -1
+        "length": 110
     },
     {
         "filmId": "zima_v_prostokvashino",
@@ -61,7 +71,7 @@
             "фэнтези",
             "приключения"
         ],
-        "length": -1
+        "length": 100
     },
     {
         "filmId": "basta_nachalo_igry",
@@ -73,15 +83,5 @@
             "биография"
         ],
         "length": 122
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
     }
 ]

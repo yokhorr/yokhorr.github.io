@@ -8,17 +8,17 @@
             "фэнтези",
             "приключения"
         ],
-        "length": -1
+        "length": 105
     },
     {
-        "filmId": "zima_v_prostokvashino",
-        "name": "Зима в Простоквашино",
+        "filmId": "hottabych",
+        "name": "Хоттабыч",
         "rating": 6,
         "genres": [
-            "семейный",
+            "фэнтези",
             "приключения"
         ],
-        "length": 95
+        "length": 100
     },
     {
         "filmId": "cheburashka_3",
@@ -29,7 +29,7 @@
             "комедия",
             "фэнтези"
         ],
-        "length": -1
+        "length": 105
     },
     {
         "filmId": "volshebnik_velikij_i_uzhasnyj",
@@ -40,17 +40,7 @@
             "приключения",
             "семейный"
         ],
-        "length": -1
-    },
-    {
-        "filmId": "hottabych",
-        "name": "Хоттабыч",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения"
-        ],
-        "length": -1
+        "length": 110
     },
     {
         "filmId": "basta_nachalo_igry",
@@ -62,5 +52,15 @@
             "биография"
         ],
         "length": 122
+    },
+    {
+        "filmId": "zima_v_prostokvashino",
+        "name": "Зима в Простоквашино",
+        "rating": 6,
+        "genres": [
+            "семейный",
+            "приключения"
+        ],
+        "length": 95
     }
 ]

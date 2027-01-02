@@ -1,5 +1,25 @@
 [
     {
+        "filmId": "hottabych",
+        "name": "Хоттабыч",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "elki_13",
+        "name": "Ёлки 13",
+        "rating": 12,
+        "genres": [
+            "комедия",
+            "семейный"
+        ],
+        "length": 85
+    },
+    {
         "filmId": "cheburashka_3",
         "name": "Чебурашка 3",
         "rating": 6,
@@ -8,7 +28,47 @@
             "комедия",
             "фэнтези"
         ],
-        "length": -1
+        "length": 105
+    },
+    {
+        "filmId": "basta_nachalo_igry",
+        "name": "Баста. Начало игры",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "музыка",
+            "биография"
+        ],
+        "length": 122
+    },
+    {
+        "filmId": "kitab_sijjin_dan_illiyyin",
+        "name": "Пункт назначения. Семейное проклятие",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 100
+    },
+    {
+        "filmId": "lockbox",
+        "name": "Заклятье. Повелитель душ",
+        "rating": 18,
+        "genres": [
+            "ужасы"
+        ],
+        "length": 105
+    },
+    {
+        "filmId": "volshebnik_velikij_i_uzhasnyj",
+        "name": "Волшебник Изумрудного города. Великий и ужасный",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения",
+            "семейный"
+        ],
+        "length": 110
     },
     {
         "filmId": "umka",
@@ -19,7 +79,7 @@
             "фэнтези",
             "приключения"
         ],
-        "length": -1
+        "length": 105
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -31,27 +91,6 @@
             "семейный"
         ],
         "length": 80
-    },
-    {
-        "filmId": "hottabych",
-        "name": "Хоттабыч",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения"
-        ],
-        "length": -1
-    },
-    {
-        "filmId": "volshebnik_velikij_i_uzhasnyj",
-        "name": "Волшебник Изумрудного города. Великий и ужасный",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения",
-            "семейный"
-        ],
-        "length": -1
     },
     {
         "filmId": "zima_v_prostokvashino",
@@ -74,27 +113,6 @@
             "фэнтези"
         ],
         "length": 65
-    },
-    {
-        "filmId": "elki_13",
-        "name": "Ёлки 13",
-        "rating": 12,
-        "genres": [
-            "комедия",
-            "семейный"
-        ],
-        "length": 85
-    },
-    {
-        "filmId": "basta_nachalo_igry",
-        "name": "Баста. Начало игры",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "музыка",
-            "биография"
-        ],
-        "length": 122
     },
     {
         "filmId": "the_debut",
@@ -121,26 +139,8 @@
         "length": 150
     },
     {
-        "filmId": "lockbox",
-        "name": "Заклятье. Повелитель душ",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 105
-    },
-    {
         "filmId": "the_caged",
         "name": "Дом-клетка. Спуск к дьяволу",
-        "rating": 18,
-        "genres": [
-            "ужасы"
-        ],
-        "length": 100
-    },
-    {
-        "filmId": "kitab_sijjin_dan_illiyyin",
-        "name": "Пункт назначения. Семейное проклятие",
         "rating": 18,
         "genres": [
             "ужасы"

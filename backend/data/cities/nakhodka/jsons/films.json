@@ -1,15 +1,5 @@
 [
     {
-        "filmId": "hottabych",
-        "name": "Хоттабыч",
-        "rating": 6,
-        "genres": [
-            "фэнтези",
-            "приключения"
-        ],
-        "length": -1
-    },
-    {
         "filmId": "cheburashka_3",
         "name": "Чебурашка 3",
         "rating": 6,
@@ -18,7 +8,27 @@
             "комедия",
             "фэнтези"
         ],
-        "length": -1
+        "length": 105
+    },
+    {
+        "filmId": "the_debut",
+        "name": "Дебют",
+        "rating": 18,
+        "genres": [
+            "драма",
+            "комедия"
+        ],
+        "length": 105
+    },
+    {
+        "filmId": "hottabych",
+        "name": "Хоттабыч",
+        "rating": 6,
+        "genres": [
+            "фэнтези",
+            "приключения"
+        ],
+        "length": 100
     },
     {
         "filmId": "tri_bogatyrja_i_gusilebedi",
@@ -40,7 +50,7 @@
             "приключения",
             "семейный"
         ],
-        "length": -1
+        "length": 110
     },
     {
         "filmId": "tri_kota_dalnie_strany",
@@ -75,7 +85,7 @@
             "фэнтези",
             "приключения"
         ],
-        "length": -1
+        "length": 105
     },
     {
         "filmId": "zima_v_prostokvashino",
@@ -107,16 +117,6 @@
             "биография"
         ],
         "length": 122
-    },
-    {
-        "filmId": "the_debut",
-        "name": "Дебют",
-        "rating": 18,
-        "genres": [
-            "драма",
-            "комедия"
-        ],
-        "length": 105
     },
     {
         "filmId": "the_caged",
